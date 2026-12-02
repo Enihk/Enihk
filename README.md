@@ -1,83 +1,40 @@
 # Hi, I'm Khaing Zin Zin
 
-**Computer Science Student | Aspiring Cloud & Platform Engineer**
+**Cloud & Platform Engineering | Computer Science Student**
 
-I'm a CS student with a strong focus on cloud infrastructure and platform engineering. I enjoy solving complex problems through automation and infrastructure as code.
-
----
+I'm a CS student focused on cloud infrastructure and platform engineering. I enjoy automating infrastructure with Terraform and running workloads on Kubernetes.
 
 ## About Me
 
-- Bachelor of Computer Science (Honors) — Universiti Tunku Abdul Rahman (UTAR), Malaysia · Dean's List
-- Certified in **Terraform (HashiCorp)** **AWS Academy Cloud Foundations** **KCNA: Kubernetes and Cloud Native Associate** **KCSA: Kubernetes and Cloud Native Security Associate** **CKA: Certified Kubernetes Administrator** **CKAD: Certified Kubernetes Application Developer**
-- Building hands-on skills in AWS, Docker, Kubernetes, and Consul
-- Based in Malaysia
-
----
-
-## Cloud & Platform Focus Areas
-
-- **Infrastructure as Code** — Terraform (Certified)
-- **Cloud Platform** — AWS (EC2, S3, core services), GCP, Azure
-- **Containerization** — Docker, Kubernetes
-- **Service Mesh** — Consul
-- **Scripting** — Python, Bash (basic)
-
----
-
-## Tech Stack
-
-**Cloud & DevOps**
-- Terraform · AWS · Docker · Kubernetes · Consul · GCP · Azure
-
-**Programming**
-- Python · C++ · Java · JavaScript · HTML · CSS · SQL
-
-**Tools**
-- Git · GitHub · VS Code
-
-**Languages**
-- Burmese (native) · English (upper-intermediate) · German (basic)
-
----
+- Bachelor of Computer Science (Honours), Universiti Tunku Abdul Rahman (UTAR), Malaysia · Dean's List
+- Cloud / Infrastructure Intern at KDS Consulting (Terraform, UAT environments, security testing)
+- Hands-on with AWS, Alibaba Cloud, Docker, Kubernetes and Consul
 
 ## Certifications
 
-| Certification | Issuer | Year |
+| Certification | Issuer | Date |
 |---|---|---|
-| CKAD: Certified Kubernetes Application Developer | The Linux Foundation | 2026 
-| CKA: Certified Kubernetes Administrator | The Linux Foundation | 2026 
-| KCSA: Kubernetes and Cloud Native Security Associate | The Linux Foundation | 2026 
-| KCNA: Kubernetes and Cloud Native Associate | The Linux Foundation | 2026 
-| HashiCorp Certified: Terraform Associate (003) | HashiCorp | 2026 |
+| CKAD: Certified Kubernetes Application Developer | The Linux Foundation | Nov 2026 |
+| CKA: Certified Kubernetes Administrator | The Linux Foundation | Nov 2026 |
+| KCSA: Kubernetes and Cloud Native Security Associate | The Linux Foundation | Aug 2026 |
+| KCNA: Kubernetes and Cloud Native Associate | The Linux Foundation | Jul 2026 |
+| HashiCorp Certified: Terraform Associate | HashiCorp | Mar 2026 |
 | AWS Academy Cloud Foundations | AWS | 2025 |
-<!-- | AWS Solutions Architect – Associate *(in progress)* | AWS | Expected June 2026 | -->
 
----
+## Tech Stack
+
+- **Cloud & DevOps:** Terraform · AWS · Alibaba Cloud · Azure · Docker · Kubernetes · Consul · Vagrant
+- **Programming:** Python · Bash · Java · C++ · JavaScript · SQL
+- **Tools:** Git · GitHub · Linux
 
 ## Projects
 
-### Ecommerce Website
-A user-friendly responsive website for buying electronic fitness tools.
-- Built with HTML, CSS, JavaScript
-- 🔗 [Live Demo](https://fitnessyay.vercel.app)
-
----
-
-## Current Goals
-
-- Build public cloud infrastructure projects with Terraform and AWS
-- Deepen hands-on skills in Docker and Kubernetes
-- Grow toward a **Cloud / Platform Engineer** role
-
----
+- [Terraform KIND Cluster](https://github.com/Enihk/terraform-kind-cluster): Kubernetes-in-Docker cluster managed with Terraform
+- [Dashboard Counting App on AWS](https://github.com/Enihk/Dashboard-Counting-App-on-AWS-using-Terraform): Terraform deployment of a two-service app on AWS
+- [Ecommerce Website](https://fitnessyay.vercel.app): responsive storefront built with HTML, CSS and JavaScript
 
 ## Contact
 
 - Portfolio: [www.khaingzinzin.website](https://www.khaingzinzin.website/)
+- LinkedIn: [zin-zin](https://www.linkedin.com/in/zin-zin-2a01161a4/)
 - Email: khinezinzin7777@gmail.com
-- Malaysia
-
----
-
-*Currently transitioning from general CS into cloud and platform engineering — one cert, one project, one step at a time.*
