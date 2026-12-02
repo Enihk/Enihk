@@ -1,8 +1,8 @@
 # Hi, I'm Khaing Zin Zin
 
-**Cloud & Platform Engineering | Computer Science Student**
+**Cloud, DevOps & Platform Engineering**
 
-I'm a CS student focused on cloud infrastructure and platform engineering. I enjoy automating infrastructure with Terraform and running workloads on Kubernetes.
+I focus on cloud infrastructure, DevOps and platform engineering. I enjoy automating infrastructure with Terraform and running workloads on Kubernetes.
 
 ## About Me
 
