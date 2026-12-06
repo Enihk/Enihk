@@ -36,5 +36,5 @@ I focus on cloud infrastructure, DevOps and platform engineering. I enjoy automa
 ## Contact
 
 - Portfolio: [www.khaingzinzin.website](https://www.khaingzinzin.website/)
-- LinkedIn: [zin-zin](https://www.linkedin.com/in/zin-zin-2a01161a4/)
+- LinkedIn: [zin-zin](https://www.linkedin.com/in/khaing-zin-zin-2a01161a4/)
 - Email: khinezinzin7777@gmail.com
