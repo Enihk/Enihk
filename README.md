@@ -14,6 +14,7 @@ I focus on cloud infrastructure, DevOps and platform engineering. I enjoy automa
 
 | Certification | Issuer | Date |
 |---|---|---|
+| CKS: Certified Kubernetes Security Specialist | The Linux Foundation | Dec 2026 |
 | CKAD: Certified Kubernetes Application Developer | The Linux Foundation | Nov 2026 |
 | CKA: Certified Kubernetes Administrator | The Linux Foundation | Nov 2026 |
 | KCSA: Kubernetes and Cloud Native Security Associate | The Linux Foundation | Aug 2026 |
@@ -29,9 +30,11 @@ I focus on cloud infrastructure, DevOps and platform engineering. I enjoy automa
 
 ## Projects
 
-- [Terraform KIND Cluster](https://github.com/Enihk/terraform-kind-cluster): Kubernetes-in-Docker cluster managed with Terraform
-- [Dashboard Counting App on AWS](https://github.com/Enihk/Dashboard-Counting-App-on-AWS-using-Terraform): Terraform deployment of a two-service app on AWS
+- [Bookinfo CI/CD with GitHub Actions & Docker Hub](https://github.com/Enihk/BookInfo-GitHubAction-with-DockerHub): GitHub Actions pipeline that builds, versions and publishes Bookinfo images to Docker Hub
+- [AWS VPC Peering with Terraform](https://github.com/Enihk/YOUR-VPC-PEERING-REPO): private connectivity between AWS VPCs using Terraform, route tables and security groups
 - [Ecommerce Website](https://fitnessyay.vercel.app): responsive storefront built with HTML, CSS and JavaScript
+
+[More on GitHub](https://github.com/Enihk)
 
 ## Contact
 
